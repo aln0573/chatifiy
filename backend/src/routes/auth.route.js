@@ -1,9 +1,8 @@
 import express from 'express'
+import { SignUp } from '../controllers/auth.controller.js'
 
 const router = express.Router()
 
- router.get('/', (req, res) => {
-    res.send('Hello world')
- })
+ router.post('/signup', SignUp)
 
 export default router
